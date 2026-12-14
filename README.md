@@ -2,7 +2,7 @@
 
 ## Individual Contributions
 
-**Koichi Saw and Arthur Shen:**
+**Koichi Saw and Arthur Shen**
 
 ## Objective
 Fine-tune a pretrained YOLO11n detector on aerial imagery and investigate whether increasing input resolution improves detection without increasing model parameter count.
