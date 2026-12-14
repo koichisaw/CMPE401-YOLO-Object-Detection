@@ -1,0 +1,3 @@
+Model,Resolution,Epochs,Training_images,Validation_images,Precision,Recall,mAP50,mAP50-95,Training_time_sec
+Baseline_640,640,10,1500,548,0.322,0.239,0.197,0.109,424.07006788253784
+Improved_800,800,10,1500,548,0.362,0.29,0.249,0.14,494.4780123233795
