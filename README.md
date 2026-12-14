@@ -1,7 +1,5 @@
 # CMPE 401 — Project 1: YOLO11 Object Detection
 
-## Individual Contributions
-
 **Koichi Saw and Arthur Shen**
 
 ## Objective
