@@ -1,6 +1,9 @@
 # CMPE 401 — Project 1: YOLO11 Object Detection
 
-**Koichi Saw and Arthur Shen | University of British Columbia | December 2026**
+## Individual Contributions
+
+- **Koichi Saw:** Completed the first phase of the project, including dataset preparation, baseline YOLO11n implementation, training, and initial performance evaluation.
+- **Arthur Shen:** Completed the second phase of the project, including the higher-resolution improvement experiment, performance comparison, and analysis of the improved model.
 
 ## Objective
 Fine-tune a pretrained YOLO11n detector on aerial imagery and investigate whether increasing input resolution improves detection without increasing model parameter count.
