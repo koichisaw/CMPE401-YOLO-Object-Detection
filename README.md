@@ -2,8 +2,7 @@
 
 ## Individual Contributions
 
-- **Koichi Saw:** Completed the first phase of the project, including dataset preparation, baseline YOLO11n implementation, training, and initial performance evaluation.
-- **Arthur Shen:** Completed the second phase of the project, including the higher-resolution improvement experiment, performance comparison, and analysis of the improved model.
+**Koichi Saw and Arthur Shen:**
 
 ## Objective
 Fine-tune a pretrained YOLO11n detector on aerial imagery and investigate whether increasing input resolution improves detection without increasing model parameter count.
@@ -12,6 +11,11 @@ Fine-tune a pretrained YOLO11n detector on aerial imagery and investigate whethe
 VisDrone2019-DET contains ten classes: pedestrian, people, bicycle, car, van, truck, tricycle, awning-tricycle, bus and motor. Ultralytics downloaded and converted the annotations. A fixed random sample of 1,500 of 6,471 training images (seed 42) was used, with all 548 official validation images (38,759 annotated instances). The 1,610 test-dev images were downloaded but not evaluated. The subset manifest is included.
 
 Both runs started from the same pretrained `yolo11n.pt` checkpoint and used 10 epochs, batch size 8, AdamW, initial learning rate 0.001, seed 42, deterministic mode, two workers, and a Tesla T4 GPU. Saved argument files agree except for resolution and run/output names. The only deliberately modified training variable was input resolution (640 versus 800). The higher resolution increases input pixel count by 56.25%, potentially retaining spatial detail that would otherwise be lost during resizing. This is the theory-driven improvement cycle.
+
+## Individual Contributions
+
+- **Koichi Saw:** Completed the first phase of the project, including dataset preparation, baseline YOLO11n implementation, training, and initial performance evaluation.
+- **Arthur Shen:** Completed the second phase of the project, including the higher-resolution improvement experiment, performance comparison, and analysis of the improved model.
 
 ## Validation results
 
